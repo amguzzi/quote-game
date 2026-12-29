@@ -1,6 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="8" fill="#fbf8f1"/>
-  <rect width="64" height="64" rx="8" fill="none" stroke="#ddd5c2" stroke-width="2"/>
-  <text x="32" y="43" font-family="Georgia, 'Times New Roman', serif" font-size="26"
-        text-anchor="middle" fill="#211d15">amg</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="6" fill="#121212"/><path d="M12 9v14l11-7z" fill="#f7da21"/></svg>

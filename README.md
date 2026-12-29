@@ -1,11 +1,19 @@
-# Redacted
+# play.annmarieguzzi.com
+
+`index.html` is the homepage, which links to the games. Each game has its own
+folder. To add a game, add its folder and a card on the homepage.
+
+Files inside a game are linked with full paths (`/redacted/quotes.js`), because
+the address has no trailing slash.
+
+# Redacted (`/redacted`)
 
 A play-once web game. You read real historical reactions to new
 technologies with the innovation blacked out, and guess what they were
 afraid of. Then you meet the author — and the year, which is usually the
 punchline (one of them is Plato).
 
-**The whole thing:**
+**The whole thing**, in `redacted/`:
 
 | File | What it is |
 |------|------------|
@@ -13,9 +21,8 @@ punchline (one of them is Plato).
 | `quotes.js`  | The quote deck, encoded (see "Editing the deck") |
 | `favicon.svg`, `apple-touch-icon.png`, `og-image.png` | Icon + social preview card |
 
-Serve the two files from anywhere static (Vercel, Netlify, GitHub Pages)
-and it works. Opening `index.html` locally also works, though guess
-tracking may be blocked from `file://`.
+Serve the repo root from anywhere static and it works. To run it locally:
+`python3 -m http.server`, then open `localhost:8000/redacted/`.
 
 ## How it plays
 
