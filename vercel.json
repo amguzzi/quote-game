@@ -1,0 +1,6 @@
+{
+  "rewrites": [
+    { "source": "/2026", "destination": "https://26crossword.vercel.app/2026" },
+    { "source": "/2026/:path*", "destination": "https://26crossword.vercel.app/2026/:path*" }
+  ]
+}
